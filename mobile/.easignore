@@ -1,0 +1,16 @@
+node_modules/
+.android-tools/
+.git/
+.expo/
+dist/
+android/
+ios/
+.env*
+credentials.json
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.aab
+*.apk

@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "mobile",
+    "name": "DomesticQuest",
     "slug": "mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/dq-icon.png",
     "scheme": "mobile",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -12,11 +12,13 @@
     },
     "android": {
       "package": "com.domesticquest.app",
+      "versionCode": 5,
+      "allowBackup": false,
+      "blockedPermissions": ["android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE", "android.permission.SYSTEM_ALERT_WINDOW"],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#101525",
+        "foregroundImage": "./assets/images/dq-foreground.png",
+        "monochromeImage": "./assets/images/dq-mono.png"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
@@ -24,31 +26,23 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/dq-favicon.png"
     },
     "plugins": [
       "./plugins/withNdkVersion",
-      "expo-router",
+      ["expo-build-properties", {"android": {"targetSdkVersion": 36, "compileSdkVersion": 36, "usesCleartextTraffic": false}}],
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/images/dq-splash.png",
+          "imageWidth": 240,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
+          "backgroundColor": "#101525"
         }
       ],
       "expo-font"
     ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": false
-    },
     "extra": {
-      "router": {},
       "eas": {
         "projectId": "99a791f7-2c58-41ab-9409-2de8d038a00a"
       }
